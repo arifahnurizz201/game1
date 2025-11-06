@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎯 Tic Tac Toe - Lawan Komputer</title>
+
+<style>
+  /* 🌌 Gaya Umum - Tema Neon Biru Ungu */
+  body {
+    background: radial-gradient(circle at center, #0f2027, #203a43, #2c5364);
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    margin: 0;
+    overflow-x: hidden;
+  }
+
+  h1 {
+    font-size: 5vw;
+    margin-top: 4vh;
+    text-shadow: 0 0 15px #00f5ff, 0 0 30px #8a2be2;
+    animation: glow 3s infinite alternate;
+  }
+
+  @keyframes glow {
+    from { text-shadow: 0 0 10px #00f5ff; }
+    to { text-shadow: 0 0 25px #8a2be2, 0 0 50px #00f5ff; }
+  }
+
+  .board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1vw;
+    width: min(80vw, 400px);
+    height: min(80vw, 400px);
+    margin: 5vh auto;
+  }
+
+  .cell {
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid rgba(0, 255, 255, 0.4);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10vw;
+    color: #00e0ff;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .cell:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: scale(1.05);
+  }
+
+  .cell.taken {
+    cursor: not-allowed;
+  }
+
+  #status {
+    font-size: 4vw;
+    margin-top: 2vh;
